@@ -1,22 +1,33 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
-.vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-file
-*.flf
-#Test results file
-TestResults.xml
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amazon Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Amazon Demo</h1>
+  <a href="cart.html">🛒 Cart</a>
+</header>
+
+<div class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <h3>Smartphone</h3>
+    <p>$300</p>
+    <button onclick="addToCart('Smartphone',300)">Add to cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <h3>Laptop</h3>
+    <p>$900</p>
+    <button onclick="addToCart('Laptop',900)">Add to cart</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
